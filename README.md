@@ -12,7 +12,7 @@ Average Years of Schooling
 
 The project includes Data Cleaning, Feature Engineering, SQL Database Design, EDA, and Dashboard Development (Power BI)
 
-**Domain**
+**Domain*
 Education Analytics | Socio-Economic Data Analysis
 
 **Tech Stack**
